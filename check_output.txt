@@ -1,0 +1,15 @@
+Remainder curvature, Taylor coefficients and weighted bound OK
+289 signed pairs including both grazing endpoints
+9 critical points, 4 level contacts, unused test = 1/3
+Rejected wrong curvature coefficient and wrong diagonal value
+case N input occupied-leaves max-depth output grid-error
+square 4 1024 4 1 24 1.731e-02
+line 4 256 16 4 96 1.719e-04
+cluster 4 356 11 7 64 2.378e-06
+square 16 1024 16 2 96 4.909e-03
+line 16 256 32 5 176 2.253e-05
+cluster 16 356 36 11 189 7.497e-08
+square 64 1024 64 3 371 3.724e-04
+line 64 256 128 7 256 0.000e+00
+cluster 64 356 256 15 261 1.110e-16
+Rejected an altered second moment and negative weights
